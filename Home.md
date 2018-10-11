@@ -7,3 +7,8 @@ Welcome to the hello-world wiki!
 
 > 여기는 인용문입니다.
 
+public class Gugudan {
+public static void main(string[] args) {
+
+}
+}
